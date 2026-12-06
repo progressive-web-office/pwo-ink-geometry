@@ -1,0 +1,9 @@
+version = 1
+SPDX-PackageName = "pwo-ink-geometry"
+SPDX-PackageDownloadLocation = "https://github.com/progressive-web-office/pwo-ink-geometry"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Progressive Web Office contributors"
+SPDX-License-Identifier = "AGPL-3.0-or-later"

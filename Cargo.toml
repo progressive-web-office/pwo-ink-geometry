@@ -1,0 +1,19 @@
+[package]
+name = "pwo-ink-geometry"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+publish = false
+description = "Point-to-segment distance for editable vector strokes"
+repository = "https://github.com/progressive-web-office/pwo-ink-geometry"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+web-abi = []
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+strip = true
